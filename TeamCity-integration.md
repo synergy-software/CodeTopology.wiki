@@ -1,4 +1,5 @@
-##Prerequisites
+##Prerequisites 
+### SVN repositories
 CodeTopology is using svn.exe to generate svn log. It is a part of TortoiseSVN so you have to install TortoiseSVN with selected "command line client tools" option.
 
 ![TortoiseSVN install](https://github.com/synergy-software/CodeTopology/blob/master/doc/TeamCity/Step00.jpg?raw=true)
