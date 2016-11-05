@@ -27,6 +27,16 @@ for example C:\Tools\CodeTopology. Next add to your build a powershell build ste
 
 ![VCS checkout mode](https://github.com/synergy-software/CodeTopology/blob/master/doc/TeamCity/Step01.jpg?raw=true)
 
+**Script source** for SVN repository
+```powershell
+c:\Tools\CodeTopology\GenerateReport.ps1 -VCS SVN -CheckoutDir %system.teamcity.build.checkoutDir%
+```
+
+**Script source** for Git repository
+```powershell
+c:\Tools\CodeTopology\GenerateReport.ps1 -VCS Git -CheckoutDir %system.teamcity.build.checkoutDir%
+```
+
 ...and the last step is to add "CodeTopologyReport.html" file to your build artifacts (Artifact paths field)
 
 ![VCS checkout mode](https://github.com/synergy-software/CodeTopology/blob/master/doc/TeamCity/Step02.jpg?raw=true)
